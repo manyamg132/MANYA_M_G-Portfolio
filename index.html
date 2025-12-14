@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, Helvetica, sans-serif; }
+    body { background: #f2f5f7; color: #2c3e50; }
+    a { text-decoration: none; color: inherit; }
+
+    /* NAVBAR */
+    .navbar {
+      background: linear-gradient(90deg, #4a90e2, #357abd);
+      color: #fff;
+      padding: 16px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    .navbar h1 { font-size: 22px; }
+    .nav-links a {
+      margin-left: 25px;
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-weight: 500;
+    }
+    .nav-links a.active, .nav-links a:hover { background: rgba(255,255,255,0.2); }
+
+    /* HERO */
+    .hero {
+      background: linear-gradient(135deg, #6f7bd9, #7b5fbf);
+      color: #fff;
+      padding: 80px 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+    }
+    .hero-text h2 { font-size: 48px; line-height: 1.2; margin-bottom: 20px; }
+    .hero-text p { font-size: 18px; max-width: 520px; margin-bottom: 30px; }
+    .hero-buttons a {
+      display: inline-block;
+      margin-right: 15px;
+      padding: 12px 26px;
+      border-radius: 6px;
+      border: 2px solid #fff;
+      font-weight: 600;
+    }
+    .hero-buttons a.primary { background: #fff; color: #4a63e7; }
+    .hero-buttons a.secondary { background: transparent; color: #fff; }
+
+    .hero-img img {
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 6px solid rgba(255,255,255,0.7);
+    }
+
+    /* SECTION BASE */
+    section { padding: 70px 60px; }
+    .section-title {
+      font-size: 34px;
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    /* QUICK LINKS */
+    .quick-links { display: grid; grid-template-columns: repeat(2, 1fr); gap: 40px; max-width: 900px; margin: auto; }
+    .card {
+      background: #fff;
+      padding: 50px 40px;
+      border-radius: 14px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+    .card h3 { font-size: 22px; margin-bottom: 10px; }
+    .card p { color: #555; margin-bottom: 25px; }
+    .card a {
+      padding: 10px 22px;
+      border: 2px solid #4a90e2;
+      border-radius: 6px;
+      color: #4a90e2;
+      font-weight: 600;
+    }
+
+    /* CONTENT BLOCKS */
+    .block {
+      background: #eef2f3;
+      padding: 35px 40px;
+      border-radius: 14px;
+      margin-bottom: 40px;
+    }
+    .block h3 {
+      font-size: 28px;
+      color: #4a90e2;
+      margin-bottom: 25px;
+      border-bottom: 2px solid #4a90e2;
+      padding-bottom: 10px;
+    }
+
+    .info-row {
+      background: #fff;
+      padding: 16px 20px;
+      border-radius: 8px;
+      margin-bottom: 14px;
+      display: flex;
+    }
+    .info-row strong { width: 260px; }
+
+    /* EDUCATION */
+    .edu-item { background: #eef2f3; padding: 30px; border-radius: 14px; margin-bottom: 30px; }
+    .edu-item h4 { font-size: 20px; margin-bottom: 8px; }
+    .edu-item span { float: right; color: #555; }
+
+    /* HOBBIES */
+    .hobbies { display: grid; grid-template-columns: repeat(6, 1fr); gap: 20px; }
+    .hobby { background: #fff; padding: 25px 10px; border-radius: 14px; text-align: center; font-weight: 600; }
+
+    footer {
+      background: #357abd;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 60px;
+    }
+
+    @media(max-width:900px){
+      .hero { flex-direction: column-reverse; text-align: center; }
+      .quick-links { grid-template-columns: 1fr; }
+      .hobbies { grid-template-columns: repeat(2, 1fr); }
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <div class="navbar">
+    <h1>My Portfolio</h1>
+    <div class="nav-links">
+      <a href="#home" class="active">Home</a>
+      <a href="#resume">Resume</a>
+      <a href="#biodata">Bio-data</a>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h2> Hi, I'm MANYA M G </h2>
+      <h2>Welcome to<br>My Portfolio</h2>
+      <p>Explore my professional journey and personal background</p>
+      <div class="hero-buttons">
+        <a href="#resume" class="primary">View Resume</a>
+        <a href="#biodata" class="secondary">View Bio-data</a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="photoM.jpeg" alt="Profile Photo">
+    </div>
+  </section>
+
+  <!-- QUICK LINKS -->
+  <section>
+    <h2 class="section-title">Quick Links</h2>
+    <div class="quick-links">
+      <div class="card">
+        <h3>Resume</h3>
+        <p>Professional experience, skills, and achievements</p>
+        <a href="#resume">View Resume →</a>
+      </div>
+      <div class="card">
+        <h3>Bio-data</h3>
+        <p>Personal information and background details</p>
+        <a href="#biodata">View Bio-data →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- BIODATA -->
+  <section id="biodata">
+    <div class="block">
+      <h3>Personal Information</h3>
+      <div class="info-row"><strong>Full Name:</strong> MANYA M G </div>
+      <div class="info-row"><strong>Location:</strong> Bangalore, Karnataka, India</div>
+      <div class="info-row"><strong>Nationality:</strong> Indian</div>
+      <div class="info-row"><strong>Gender & Pronouns:</strong> Female • She/Her</div>
+      <div class="info-row"><strong>Languages:</strong> English, Kannada, Hindi</div>
+      <div class="info-row"><strong>Focus Areas:</strong> Web Development, AI, Data Science, Machine Learning, Emerging Tech</div>
+    </div>
+
+    <div class="block">
+      <h3>Contact Details</h3>
+      <div class="info-row"><strong>Email:</strong> manyamg132@gmail.com</div>
+      <div class="info-row"><strong>Phone:</strong> +91 8971930382</div>
+      <div class="info-row"><strong>Current City:</strong> Bangalore, India</div>
+      <div class="info-row"><strong>LinkedIn:</strong> https://www.linkedin.com/in/manya-m-g-aa30192ba </div>
+      <div class="info-row"><strong>GitHub:</strong> https://github.com/manyamg132 </div>
+      <div class="info-row"><strong>Availability:</strong> Open to internships and projects</div>
+    </div>
+
+    <div class="block">
+      <h3>Educational Background</h3>
+      <div class="edu-item">
+        <span>Aug 2023 - Present</span>
+        <h4>Bachelor of Engineering, Computer Science</h4>
+        <p>JSS Academy of Technical Education, Bengaluru </p>
+        <p>CGPA: 8.94</p>
+      </div>
+
+     <div class="edu-item">
+        <span>2021 - 2023</span>
+        <h4>State Board, Pre-University College</h4>
+        <p>Maganur Basappa PU Science College, Davanagere </p>
+        <p>Percentage: 93.67%</p>
+      </div>
+    </div>
+
+      <div class="edu-item">
+        <span>2020 - 2021</span>
+        <h4>State Board, High School</h4>
+        <p>Amrutha Varshini Vidyalaya, Kumarapatnam </p>
+        <p>Percentage: 98.56%</p>
+      </div>
+    </div>
+
+    <div class="block">
+      <h3>Hobbies & Interests</h3>
+      <div class="hobbies">
+        <div class="hobby">Hackathons & Coding</div>
+        <div class="hobby">Drawing & Sketching</div>
+        <div class="hobby">Badminton</div>
+        <div class="hobby">Side Projects</div>
+        <div class="hobby">Music</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESUME -->
+  <section id="resume">
+    <div class="block">
+      <h3>Resume</h3>
+      <div class="info-row"><strong>Name:</strong> MANYA M G </div>
+      <div class="info-row"><strong>Email:</strong> manyamg132@gmail.com</div>
+      <div class="info-row"><strong>Mobile:</strong> +91 8971930382</div>
+      <div class="info-row"><strong>Location:</strong> Bangalore, India</div>
+    </div>
+
+    <div class="block">
+      <h3>Education</h3>
+      <ul>
+        <li>B.E. Computer Science & Engineering at JSSATEB – VTU (Ongoing)</li>
+        <li>PUC – Maganur Basappa PU Science College, Davanagere  </li>
+        <li>Schooling – Amrutha Varshini Vidyalaya, Kumarapatnam </li>
+      </ul>
+    </div>
+
+    <div class="block">
+      <h3>Technical Skills</h3>
+      <ul>
+        <li>C, Java</li>
+        <li>HTML, CSS, JavaScript</li>
+        <li>MySQL</li>
+      </ul>
+    </div>
+
+    <div class="block">
+      <h3>Projects & Certifications</h3>
+      <ul>
+        <li>Hybrid LLVM Compiler - AI Advisor Project </li>
+        <li>NVIDIA LLM Prompt Engineering Certificate </li>
+        <li>Other Online Certifications </li>
+      </ul>
+    </div>
+
+    <div class="block">
+      <h3>Interests</h3>
+      <ul>
+        <li>Software Development</li>
+        <li>Problem Solving</li>
+        <li>Learning New Technologies</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 VTU Web Programming Lab Portfolio
+  </footer>
+
+</body>
+</html>
